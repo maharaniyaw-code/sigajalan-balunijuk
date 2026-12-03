@@ -1,0 +1,6 @@
+{
+  "name": "SIGAjalan — Desa Balunijuk",
+  "description": "Aplikasi web pelaporan dan pemantauan kerusakan infrastruktur jalan partisipatif berbasis peta di kawasan Desa Balunijuk.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
